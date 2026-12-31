@@ -2,6 +2,7 @@
 
 [![Lean 4.37.1](https://img.shields.io/badge/Lean-4.37.1%20pure%20kernel-blue)](lean/HeilbronnSquare66.lean)
 [![Official Record PR #1040](https://img.shields.io/badge/tejstead%2Fheilbronn--site-PR%20%231040%20MERGED-brightgreen)](https://github.com/tejstead/heilbronn-site/pull/1040)
+[![DOI](https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.25832266-0077B5)](https://doi.org/10.5281/zenodo.25832266)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5544--1772-A6CE39)](https://orcid.org/0009-0005-5544-1772)
 
 **Author:** Mikołaj Kuśmierek (University of Szczecin, ORCID [`0009-0005-5544-1772`](https://orcid.org/0009-0005-5544-1772))  
